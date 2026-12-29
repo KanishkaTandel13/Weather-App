@@ -78,7 +78,7 @@ Through this project, I gained practical experience in:
 
 **Kanishka Tandel**
 
-GitHub: [tandelkanishka2006-13](https://github.com/tandelkanishka2006-13)
+GitHub: [tandelkanishka2006-13](https://github.com/KanishkaTandel13)
 
 ---
 
